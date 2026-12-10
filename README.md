@@ -1,3 +1,7 @@
+> [!WARNING]
+> **DEPRECATED & ARCHIVED (2026-12-10):** This `v3.8.0` server fork is retired and no longer maintained.
+> Canonical personal Wealthfolio now runs vanilla upstream [`wealthfolio/wealthfolio`](https://github.com/wealthfolio/wealthfolio) (`>= v3.13.1`) on `M5-02` with native 83-tool MCP support (account limits removed, two-phase prepare/commit writes included).
+
 <div align="center">
   <a href="https://github.com/wealthfolio/wealthfolio">
     <img src="assets/brand/icon.png" alt="Logo" width="80" height="80">
